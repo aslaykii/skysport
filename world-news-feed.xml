@@ -5,16 +5,25 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:12:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:54:57 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
-      <title>Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats</title>
+      <title>Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor</title>
       <link>https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb</link>
       <guid isPermaLink="false">aae93de8559c412ec039</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
       <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 22:59:29 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 23:49:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour</title>
+      <link>https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb</link>
+      <guid isPermaLink="false">8ddac9ee9df47e8d4fa2</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sat, 28 Nov 2026 23:36:34 +0000</pubDate>
     </item>
     <item>
       <title>Why Spain's upcoming election matters to the world</title>
@@ -159,15 +168,6 @@
       <category>Politics</category>
       <source>BBC News</source>
       <pubDate>Sat, 28 Nov 2026 16:53:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>EPA finds no elevated lead levels in drinking water following Iowa explosion</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa</link>
-      <guid isPermaLink="false">3bedfc9c4f0458ad3078</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 16:42:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
