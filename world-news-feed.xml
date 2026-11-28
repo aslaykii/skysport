@@ -5,8 +5,17 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:06:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:00:40 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Netanyahu offers to rotate Israeli premiership with main rival Eisenkot</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot</link>
+      <guid isPermaLink="false">5cabad6a8b842b7f20da</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sat, 28 Nov 2026 19:16:32 +0000</pubDate>
+    </item>
     <item>
       <title>Costa Rica bars UN rapporteur on Palestinian territories from entering the country</title>
       <link>https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories</link>
@@ -159,15 +168,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Sat, 28 Nov 2026 14:00:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb</link>
-      <guid isPermaLink="false">ca4aa2a087e8dca05876</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 13:31:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
