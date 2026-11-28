@@ -5,16 +5,34 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:56:32 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
-      <title>Netanyahu offers to rotate Israeli premiership with main rival Eisenkot</title>
+      <title>School explosion in eastern Afghanistan kills 10 and wounds 110</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110</link>
+      <guid isPermaLink="false">05e9c2a7e3db19545333</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sat, 28 Nov 2026 20:40:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government</title>
       <link>https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot</link>
       <guid isPermaLink="false">5cabad6a8b842b7f20da</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
       <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 19:16:32 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 20:04:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Department for Work and Pensions confirms cyber-attack on its systems</title>
+      <link>https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services</link>
+      <guid isPermaLink="false">4b09ef741d4750e13351</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sat, 28 Nov 2026 20:00:47 +0000</pubDate>
     </item>
     <item>
       <title>Costa Rica bars UN rapporteur on Palestinian territories from entering the country</title>
@@ -89,15 +107,6 @@
       <pubDate>Sat, 28 Nov 2026 16:53:20 +0000</pubDate>
     </item>
     <item>
-      <title>Department for Work and Pensions confirms cyber-attack on its systems</title>
-      <link>https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services</link>
-      <guid isPermaLink="false">4b09ef741d4750e13351</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 16:46:36 +0000</pubDate>
-    </item>
-    <item>
       <title>EPA finds no elevated lead levels in drinking water following Iowa explosion</title>
       <link>https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa</link>
       <guid isPermaLink="false">3bedfc9c4f0458ad3078</guid>
@@ -159,15 +168,6 @@
       <category>World</category>
       <source>BBC News</source>
       <pubDate>Sat, 28 Nov 2026 14:10:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>US regulators eye kratom as overdose deaths mount</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators</link>
-      <guid isPermaLink="false">2f05e24f1ba00d3f711a</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 14:00:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
