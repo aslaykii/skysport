@@ -5,8 +5,26 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:11:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:00:51 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Spain to vote in election that could put far right in power for first time since Franco</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco</link>
+      <guid isPermaLink="false">b40213c8f5805349fed5</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 08:33:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spaniards vote in general election with PM Sanchez in tight race</title>
+      <link>https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">74fa12b82a96aadd641e</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 29 Nov 2026 08:04:28 +0000</pubDate>
+    </item>
     <item>
       <title>Israeli leadership rivals to hold critical talks to break election deadlock</title>
       <link>https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -150,24 +168,6 @@
       <category>Politics</category>
       <source>BBC News</source>
       <pubDate>Sat, 28 Nov 2026 23:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Spain's upcoming election matters to the world</title>
-      <link>https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world</link>
-      <guid isPermaLink="false">55d471376c576729df61</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>NPR</source>
-      <pubDate>Sat, 28 Nov 2026 22:31:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Taiwan's local elections could have big impact on geopolitics across the region</title>
-      <link>https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region</link>
-      <guid isPermaLink="false">d12a3b811f92da25a127</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>NPR</source>
-      <pubDate>Sat, 28 Nov 2026 22:24:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
