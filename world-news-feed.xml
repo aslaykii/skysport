@@ -5,8 +5,26 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:59:56 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Spaniards vote in contentious election that could see far-right gains</title>
+      <link>https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez</link>
+      <guid isPermaLink="false">49d91d154c9a4b670e68</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>NPR</source>
+      <pubDate>Sun, 29 Nov 2026 09:38:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israeli leadership rivals begin talks to break election deadlock</title>
+      <link>https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">9fed1dea1be17427d177</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 29 Nov 2026 09:15:55 +0000</pubDate>
+    </item>
     <item>
       <title>Spain to vote in election that could put far right in power for first time since Franco</title>
       <link>https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco</link>
@@ -24,15 +42,6 @@
       <category>Politics</category>
       <source>BBC News</source>
       <pubDate>Sun, 29 Nov 2026 08:04:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israeli leadership rivals to hold critical talks to break election deadlock</title>
-      <link>https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">b3db4424cbd388a4a090</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 29 Nov 2026 07:19:21 +0000</pubDate>
     </item>
     <item>
       <title>‘Historic moment’ as Europe to decide on continent’s first human space programme</title>
@@ -159,15 +168,6 @@
       <category>World</category>
       <source>The Guardian</source>
       <pubDate>Sun, 29 Nov 2026 00:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war</title>
-      <link>https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">3e3eb4501096b6223785</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>BBC News</source>
-      <pubDate>Sat, 28 Nov 2026 23:14:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
