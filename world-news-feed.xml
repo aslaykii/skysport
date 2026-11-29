@@ -5,8 +5,44 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:58:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:44:04 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live</title>
+      <link>https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates</link>
+      <guid isPermaLink="false">ac8d7dafa060515843ca</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 21:36:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Houthis say they targeted Saudi gas facilities and port of Jeddah</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">6aee9d60456b7905d1d3</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 29 Nov 2026 21:25:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Harry Styles fan injured after falling from balcony at concert</title>
+      <link>https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">47c5ecbc05f07e77559a</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 29 Nov 2026 21:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Regulators seize United Fidelity Bank in biggest US bank failure since 2024</title>
+      <link>https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized</link>
+      <guid isPermaLink="false">bc49bdc82192a326ef82</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Business</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 20:53:16 +0000</pubDate>
+    </item>
     <item>
       <title>Spanish general election 2026: live results</title>
       <link>https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results</link>
@@ -15,15 +51,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Sun, 29 Nov 2026 20:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live</title>
-      <link>https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates</link>
-      <guid isPermaLink="false">ac8d7dafa060515843ca</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 20:45:42 +0000</pubDate>
     </item>
     <item>
       <title>No 10 says it still intends to bring in law to strip Peter Mandelson of peerage</title>
@@ -141,33 +168,6 @@
       <category>World</category>
       <source>BBC News</source>
       <pubDate>Sun, 29 Nov 2026 14:47:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Switzerland votes to ease strict arms export rules</title>
-      <link>https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">280d002e42020d82f3f7</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 29 Nov 2026 14:09:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism</link>
-      <guid isPermaLink="false">aaeb953650c5541b1d3e</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 14:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor</link>
-      <guid isPermaLink="false">2118237ecd6edb522161</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 14:00:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
