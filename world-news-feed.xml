@@ -5,16 +5,25 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:45:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:03:45 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
-      <title>Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor</title>
+      <title>‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china</link>
+      <guid isPermaLink="false">7bcb43d2c51ea9d49277</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 01:41:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says</title>
       <link>https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb</link>
       <guid isPermaLink="false">aae93de8559c412ec039</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
       <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 00:22:28 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 01:36:17 +0000</pubDate>
     </item>
     <item>
       <title>Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks</title>
@@ -123,15 +132,6 @@
       <category>World</category>
       <source>BBC News</source>
       <pubDate>Sat, 28 Nov 2026 18:01:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade</title>
-      <link>https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china</link>
-      <guid isPermaLink="false">7bcb43d2c51ea9d49277</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sat, 28 Nov 2026 17:39:53 +0000</pubDate>
     </item>
     <item>
       <title>Counter-terrorism police watching far-right group who pose as security guards</title>
