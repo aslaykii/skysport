@@ -5,7 +5,7 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:11:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:07:40 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
       <title>Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live</title>
@@ -14,7 +14,43 @@
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
       <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 18:06:39 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 18:53:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders</title>
+      <link>https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders</link>
+      <guid isPermaLink="false">1d9d5d6cbe77917b32d3</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 18:47:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election</title>
+      <link>https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election</link>
+      <guid isPermaLink="false">17d6d48f6cd28c388d82</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 18:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spanish general election 2026: live results</title>
+      <link>https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results</link>
+      <guid isPermaLink="false">6657c348a1ef9c9f2b8b</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 18:30:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Switzerland votes to ease strict restrictions on arms exports</title>
+      <link>https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports</link>
+      <guid isPermaLink="false">702017211c1f3b43d513</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 18:02:14 +0000</pubDate>
     </item>
     <item>
       <title>No 10 insists it still intends to bring in law to strip Peter Mandelson of peerage</title>
@@ -80,15 +116,6 @@
       <pubDate>Sun, 29 Nov 2026 16:39:45 +0000</pubDate>
     </item>
     <item>
-      <title>Senior minister warns of risk of more cyber-attacks amid DWP hack fallout</title>
-      <link>https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack</link>
-      <guid isPermaLink="false">d4185b8f0ef1b36925e6</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 15:47:03 +0000</pubDate>
-    </item>
-    <item>
       <title>Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island</title>
       <link>https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds</link>
       <guid isPermaLink="false">1d89d11d9499d8260df3</guid>
@@ -141,33 +168,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Sun, 29 Nov 2026 14:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb</link>
-      <guid isPermaLink="false">cd3094e57d08da96d919</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 14:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Menopause hormone therapy prescriptions surge 141% as patients face shortages</title>
-      <link>https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages</link>
-      <guid isPermaLink="false">1bc2e94f9f2a867abc02</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Science &amp; Technology</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 13:00:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mamdani makes strides on criminal justice efforts – after criticism from the left</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform</link>
-      <guid isPermaLink="false">afbfe855f62cfc993e44</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 13:00:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
