@@ -5,8 +5,35 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:52:42 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Spain voting in election that could put far right in power for first time since Franco</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco</link>
+      <guid isPermaLink="false">b40213c8f5805349fed5</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 10:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Labour consider charging licence fee to Netflix viewers, reports say – UK politics live</title>
+      <link>https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates</link>
+      <guid isPermaLink="false">084cbe75d1e3ee32ff57</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 10:00:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes</title>
+      <link>https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes</link>
+      <guid isPermaLink="false">9d13cd2bcc2b3a1cec07</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 29 Nov 2026 10:00:06 +0000</pubDate>
+    </item>
     <item>
       <title>Spaniards vote in contentious election that could see far-right gains</title>
       <link>https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez</link>
@@ -17,7 +44,7 @@
       <pubDate>Sun, 29 Nov 2026 09:38:16 +0000</pubDate>
     </item>
     <item>
-      <title>Israeli leadership rivals begin talks to break election deadlock</title>
+      <title>Israeli leadership rivals hold talks to break election deadlock</title>
       <link>https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">9fed1dea1be17427d177</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
@@ -26,13 +53,13 @@
       <pubDate>Sun, 29 Nov 2026 09:15:55 +0000</pubDate>
     </item>
     <item>
-      <title>Spain to vote in election that could put far right in power for first time since Franco</title>
-      <link>https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco</link>
-      <guid isPermaLink="false">b40213c8f5805349fed5</guid>
+      <title>Why Spain's election is so important</title>
+      <link>https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">38aea96b8706621ec14e</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 08:33:20 +0000</pubDate>
+      <source>BBC News</source>
+      <pubDate>Sun, 29 Nov 2026 08:41:47 +0000</pubDate>
     </item>
     <item>
       <title>Spaniards vote in general election with PM Sanchez in tight race</title>
@@ -141,33 +168,6 @@
       <category>World</category>
       <source>BBC News</source>
       <pubDate>Sun, 29 Nov 2026 02:17:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade</title>
-      <link>https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china</link>
-      <guid isPermaLink="false">7bcb43d2c51ea9d49277</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 01:41:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Watch: Flight aborts landing at LAX due to earthquake</title>
-      <link>https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d65d3fd3e4555177d393</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 29 Nov 2026 00:15:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake</link>
-      <guid isPermaLink="false">b5d54d8e22d828ef9145</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 00:12:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
