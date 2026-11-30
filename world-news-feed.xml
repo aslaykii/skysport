@@ -5,17 +5,8 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:57:48 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
-    <item>
-      <title>Federal judge pauses planned firing-squad execution of Fort Hood shooter</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter</link>
-      <guid isPermaLink="false">7fed7600b38bef021476</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Mon, 30 Nov 2026 22:54:55 +0000</pubDate>
-    </item>
     <item>
       <title>Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live</title>
       <link>https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates</link>
@@ -23,7 +14,34 @@
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>World</category>
       <source>The Guardian</source>
-      <pubDate>Mon, 30 Nov 2026 22:53:38 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:42:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Federal judge pauses planned firing-squad execution of Fort Hood shooter</title>
+      <link>https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter</link>
+      <guid isPermaLink="false">7fed7600b38bef021476</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Mon, 30 Nov 2026 23:34:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dezi Freeman: eight people arrested in three states over alleged help to slain fugitive, police say</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb</link>
+      <guid isPermaLink="false">08eab74beee2dab81ab6</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Mon, 30 Nov 2026 23:11:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jess Wilson’s pledge to scrap First Nations treaty will not save costs, former commissioner says</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb</link>
+      <guid isPermaLink="false">593e0f96ea82e81cd014</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Mon, 30 Nov 2026 23:00:06 +0000</pubDate>
     </item>
     <item>
       <title>Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99</title>
@@ -150,24 +168,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Mon, 30 Nov 2026 19:55:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates</title>
-      <link>https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates</link>
-      <guid isPermaLink="false">4dea0115d950a9219898</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Business</category>
-      <source>The Guardian</source>
-      <pubDate>Mon, 30 Nov 2026 19:51:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Delia Smith joins campaign against £1.2bn Norfolk datacentre</title>
-      <link>https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks</link>
-      <guid isPermaLink="false">c463b80855f0bd5bd313</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Climate</category>
-      <source>The Guardian</source>
-      <pubDate>Mon, 30 Nov 2026 19:48:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
