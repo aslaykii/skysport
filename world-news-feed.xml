@@ -5,7 +5,7 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:46:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:58:12 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
       <title>Kim Jong Un to visit China, says state media</title>
@@ -14,7 +14,34 @@
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>World</category>
       <source>BBC News</source>
-      <pubDate>Mon, 30 Nov 2026 02:41:45 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:37:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe</title>
+      <link>https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe</link>
+      <guid isPermaLink="false">8cdde7b14f86cac75616</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Mon, 30 Nov 2026 03:17:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Watch: Questions remain as People's Party claims victory in Spain's election</title>
+      <link>https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b34a3319dd875a0cf0e1</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>BBC News</source>
+      <pubDate>Mon, 30 Nov 2026 02:40:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told</title>
+      <link>https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost</link>
+      <guid isPermaLink="false">253093ecb6053a7c09f1</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Mon, 30 Nov 2026 02:26:21 +0000</pubDate>
     </item>
     <item>
       <title>Jess Wilson sworn in as Victoria’s 51st premier after historic election victory</title>
@@ -71,6 +98,15 @@
       <pubDate>Mon, 30 Nov 2026 00:17:27 +0000</pubDate>
     </item>
     <item>
+      <title>'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings</title>
+      <link>https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">d88141d7b77584e9b359</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Mon, 30 Nov 2026 00:01:40 +0000</pubDate>
+    </item>
+    <item>
       <title>Children as young as five to learn digital skills in national curriculum revamp in England</title>
       <link>https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england</link>
       <guid isPermaLink="false">43ddb713c4d07ed8cec8</guid>
@@ -87,15 +123,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Mon, 30 Nov 2026 00:00:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission</link>
-      <guid isPermaLink="false">66df0f3740fb88b69bf7</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 23:52:27 +0000</pubDate>
     </item>
     <item>
       <title>Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened</title>
@@ -141,33 +168,6 @@
       <category>World</category>
       <source>NPR</source>
       <pubDate>Sun, 29 Nov 2026 22:20:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spanish general election 2026: live results</title>
-      <link>https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results</link>
-      <guid isPermaLink="false">6657c348a1ef9c9f2b8b</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 22:19:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spain’s rightwing parties win majority, ending Sánchez era</title>
-      <link>https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory</link>
-      <guid isPermaLink="false">0db150ca7553771f65bc</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 29 Nov 2026 21:49:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Houthis say they targeted Saudi gas facilities and port of Jeddah</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">6aee9d60456b7905d1d3</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 29 Nov 2026 21:25:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
