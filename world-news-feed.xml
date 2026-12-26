@@ -5,8 +5,35 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:27:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:29:55 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
+    <item>
+      <title>Russia launches missile attack on Kyiv after Christmas ceasefire expires</title>
+      <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">1a50a51f4c0107d9313b</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Sat, 26 Dec 2026 01:15:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nato to bolster defences after suspected Russian missile shot down over Finland</title>
+      <link>https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland</link>
+      <guid isPermaLink="false">ec23cea6c004c10bd7c2</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Science &amp; Technology</category>
+      <source>The Guardian</source>
+      <pubDate>Fri, 25 Dec 2026 22:54:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes</title>
+      <link>https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations</link>
+      <guid isPermaLink="false">c8248402922eebc8b6bc</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Fri, 25 Dec 2026 21:54:32 +0000</pubDate>
+    </item>
     <item>
       <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
       <link>https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss</link>
@@ -15,15 +42,6 @@
       <category>World</category>
       <source>BBC News</source>
       <pubDate>Fri, 25 Dec 2026 21:15:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Christmas truce between Russia and Ukraine ends with no reports of major strikes</title>
-      <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1a50a51f4c0107d9313b</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Fri, 25 Dec 2026 21:14:34 +0000</pubDate>
     </item>
     <item>
       <title>New York governor extends moratorium on datacenters until end of 2027</title>
@@ -150,24 +168,6 @@
       <category>Politics</category>
       <source>The Guardian</source>
       <pubDate>Fri, 25 Dec 2026 14:00:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave</title>
-      <link>https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock</link>
-      <guid isPermaLink="false">c56962a0e4172954fccb</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Fri, 25 Dec 2026 13:00:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message</title>
-      <link>https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message</link>
-      <guid isPermaLink="false">b7109aef09426246c258</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Science &amp; Technology</category>
-      <source>NPR</source>
-      <pubDate>Fri, 25 Dec 2026 12:21:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
