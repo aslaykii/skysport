@@ -5,25 +5,106 @@
     <link>https://aslaykii.github.io/skysport/world-news.html</link>
     <description>Source-linked world news with concise summaries based on trusted publisher feeds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:20:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:07:37 +0000</lastBuildDate>
     <generator>SkySport World News</generator>
     <item>
-      <title>Polls close in Serbia's election for new president weeks after Vučić ousted</title>
-      <link>https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">3f73da3aab01ebd2a4c3</guid>
+      <title>Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather</link>
+      <guid isPermaLink="false">362be84d7ec7a7f270b3</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 27 Dec 2026 20:01:39 +0000</pubDate>
+      <category>Climate</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 27 Dec 2026 23:39:54 +0000</pubDate>
     </item>
     <item>
-      <title>Caribbean countries offer to mediate talks between Cuba and the US</title>
+      <title>US family killed in crash while driving wrongfully accused son home from jail</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail</link>
+      <guid isPermaLink="false">35a878c44e46aab3189c</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 27 Dec 2026 22:50:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
+      <link>https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">f47567dab1f9744c4ebe</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 27 Dec 2026 22:37:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Political newcomer Saičić declares victory in Serbia’s presidential election</title>
+      <link>https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest</link>
+      <guid isPermaLink="false">b33b5d6d167b9ad1d916</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 27 Dec 2026 22:33:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Indian nun who accused a bishop of rape launches a clothing brand</title>
+      <link>https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand</link>
+      <guid isPermaLink="false">4557ff74b4c5b5f18389</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>NPR</source>
+      <pubDate>Sun, 27 Dec 2026 22:01:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>More than 20 killed in crush at Cameroon stadium before Tiakola concert</title>
+      <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">393d1392e4441ab81960</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 27 Dec 2026 21:55:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers</title>
       <link>https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us</link>
       <guid isPermaLink="false">594c9c136cbbc684f7a3</guid>
       <description>AI summary unavailable. Open the source report for context.</description>
       <category>Politics</category>
       <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 19:52:14 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 21:47:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lawmakers warn Trump not to attack Cuba as US flexes its muscle</title>
+      <link>https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle</link>
+      <guid isPermaLink="false">66abf089fa6ed3b408c0</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>NPR</source>
+      <pubDate>Sun, 27 Dec 2026 21:12:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Serbia's student-led movement declares victory in presidential election</title>
+      <link>https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">3f73da3aab01ebd2a4c3</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>BBC News</source>
+      <pubDate>Sun, 27 Dec 2026 21:08:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Powerful storm poised to hit US east coast amid busy holiday travel season</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season</link>
+      <guid isPermaLink="false">87b6cf9e6d0fd45c5ed8</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>World</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 27 Dec 2026 20:55:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump Jr says campaigning for the Republican party has become ‘harder’</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party</link>
+      <guid isPermaLink="false">4565354e3770e4cc1828</guid>
+      <description>AI summary unavailable. Open the source report for context.</description>
+      <category>Politics</category>
+      <source>The Guardian</source>
+      <pubDate>Sun, 27 Dec 2026 20:34:30 +0000</pubDate>
     </item>
     <item>
       <title>Minnesota man arrested in suspected road-rage shooting that killed 19-year-old</title>
@@ -80,15 +161,6 @@
       <pubDate>Sun, 27 Dec 2026 18:18:58 +0000</pubDate>
     </item>
     <item>
-      <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-      <link>https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">f47567dab1f9744c4ebe</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 27 Dec 2026 18:18:37 +0000</pubDate>
-    </item>
-    <item>
       <title>Scene cut from Bollywood blockbuster after protests from Hindu nationalists</title>
       <link>https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists</link>
       <guid isPermaLink="false">cdc990571f2fbc018d07</guid>
@@ -96,78 +168,6 @@
       <category>World</category>
       <source>The Guardian</source>
       <pubDate>Sun, 27 Dec 2026 18:09:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Funeral held for Hezbollah commander killed in Israeli strike</title>
-      <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">c6caf96f59b1a3418f4a</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 27 Dec 2026 17:51:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gunshots at one of the biggest US malls prompts large police response</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police</link>
-      <guid isPermaLink="false">535954eb599b03cc261a</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 17:14:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters</title>
-      <link>https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent</link>
-      <guid isPermaLink="false">11c883f5cc49f3ee7497</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>Politics</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 17:13:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Michigan governor says she would like meet the men who plotted to kidnap her</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot</link>
-      <guid isPermaLink="false">3b819f86ca57a760dbce</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 16:55:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>At least 21 die in Cameroon stadium crush before show by French rapper Tiakola</title>
-      <link>https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon</link>
-      <guid isPermaLink="false">9d7e42ebb09694f91207</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 16:48:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession</title>
-      <link>https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">536f4fa411ffa1fdb403</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 27 Dec 2026 16:40:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london</link>
-      <guid isPermaLink="false">96ac5f42f7b1c80fd20a</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>The Guardian</source>
-      <pubDate>Sun, 27 Dec 2026 16:20:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Historic Paris BHV department store closes after 170 years</title>
-      <link>https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d57ee52324591aeddc37</guid>
-      <description>AI summary unavailable. Open the source report for context.</description>
-      <category>World</category>
-      <source>BBC News</source>
-      <pubDate>Sun, 27 Dec 2026 16:09:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
